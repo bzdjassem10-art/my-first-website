@@ -5,65 +5,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Website</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Navigation Bar -->
     <nav>
-        <h2 class="logo">my world</h2>
+        <h2 class="logo">MY WORLD</h2>
 
         <div class="links">
-            <a href="#accueil">accueil</a>
+            <a href="#accueil">Accueil</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </div>
     </nav>
 
-    <section id="accuiel">
-        <h1>Welcome To My world!</h1>
+    <!-- Home Section -->
+    <section id="accueil">
+
+        <h1>Welcome To My World!</h1>
+
         <p>I am learning web development.</p>
-       <button onclick="sayHello()">Get Started</button>
-       <button onclick="changeTheme()">Change Theme</button>
 
-function changeTheme() {
+        <button onclick="sayHello()">
+            Get Started
+        </button>
 
-    document.body.style.backgroundColor = "white";
+        <button onclick="changeTheme()">
+            Change Theme
+        </button>
 
-}
-
-
-
-
-
-
-
-
- 
     </section>
 
+    <!-- About Section -->
     <section id="about">
+
         <h2>About Me</h2>
+
         <p>This is my first website.</p>
+
     </section>
 
+    <!-- Contact Section -->
     <section id="contact">
+
         <h2>Contact Me</h2>
+
         <p>Welcome to my website!</p>
+
     </section>
-<script>
-    function sayHello() {
-      
-function changeTheme() {
 
-    document.body.style.backgroundColor = "white";
+    <!-- JavaScript -->
+    <script>
 
-}
+        function sayHello() {
 
-        alert("Ana Developer! 🚀");;
-    }
-</script>
+            alert("Ana Developer! 🚀");
+
+        }
+
+        function changeTheme() {
+
+            document.body.classList.toggle("light-mode");
+
+        }
+
+    </script>
+
 </body>
 </html>
-
