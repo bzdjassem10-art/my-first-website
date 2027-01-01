@@ -25,7 +25,17 @@
         <h1>Welcome To My world!</h1>
         <p>I am learning web development.</p>
        <button onclick="sayHello()">Get Started</button>
-        
+       
+<button onclick="sayHello()">Get Started</button>
+
+
+function changeTheme() {
+
+    document.body.classList.toggle("light-mode");
+
+}
+
+ 
     </section>
 
     <section id="about">
@@ -39,6 +49,13 @@
     </section>
 <script>
     function sayHello() {
+      
+function changeTheme() {
+
+    document.body.style.backgroundColor = "white";
+
+}
+
         alert("Ana Developer! 🚀");;
     }
 </script>
