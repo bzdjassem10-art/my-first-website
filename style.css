@@ -305,3 +305,33 @@ body.light-mode .gallery-card {
     }
 
 }
+
+/* TODO LIST */
+
+#taskList {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#taskList li {
+    background-color: #1f2937;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+body.light-mode #taskList li {
+    background-color: #e5e7eb;
+    color: #111827;
+}
