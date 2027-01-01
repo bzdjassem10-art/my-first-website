@@ -51,13 +51,45 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact">
+  
+<section id="contact">
 
-        <h2>Contact Me</h2>
+    <h2>Contact Me</h2>
 
-        <p>Welcome to my website!</p>
+    <p>Send me a message!</p>
 
-    </section>
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+    <p id="result"></p>
+
+</section>
+
 
     <!-- JavaScript -->
     <script>
