@@ -25,3 +25,33 @@ button {
     border-radius: 10px;
     cursor: pointer;
 }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #111827;
+}
+
+.logo {
+    color: #22c55e;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.links a:hover {
+    color: #22c55e;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+section h2 {
+    color: #22c55e;
+}
