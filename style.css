@@ -126,3 +126,39 @@ body.light-mode section h2 {
     }
 
 }
+
+/* CONTACT FORM */
+
+form {
+    max-width: 450px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 15px;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    background-color: #1f2937;
+    color: white;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+body.light-mode input,
+body.light-mode textarea {
+    background-color: #f3f4f6;
+    color: #111827;
+    border-color: #d1d5db;
+}
+
+#result {
+    color: #22c55e;
+}
