@@ -30,3 +30,15 @@ let country = "Algeria";
 
 alert("My name is " + name);
 alert("I live in " + country);
+
+let name = "Developer";
+
+let age = 20;
+
+let country = "Algeria";
+
+alert(name);
+
+alert(age);
+
+alert(country);
