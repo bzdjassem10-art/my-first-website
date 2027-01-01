@@ -5,231 +5,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My Website</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- NAVIGATION -->
     <nav>
         <h2 class="logo">MY WORLD</h2>
 
-        <div class="links"> <a href="#gallery">Gallery</a>
-            <a href="#accueil">Accueil</a>
+        <div class="links">
+            <a href="#accueil">Home</a>
             <a href="#about">About</a>
-           <a href="#projects">Projects</a>
+            <a href="#projects">Projects</a>
+            <a href="#gallery">Gallery</a>
             <a href="#contact">Contact</a>
+            <a href="#todo">Tasks</a>
         </div>
     </nav>
 
-    <!-- Home Section -->
+    <!-- HOME -->
     <section id="accueil">
 
         <h1>Welcome To My World!</h1>
 
         <p>I am learning web development.</p>
 
-        <button onclick="sayHello()">
-            Get Started
-        </button>
+        <button onclick="sayHello()">Get Started</button>
 
-        <button onclick="changeTheme()">
-            Change Theme
-        </button>
+        <button onclick="changeTheme()">Change Theme</button>
 
-<div id="clock">
-    00:00:00
-</div>
+        <div id="clock">00:00:00</div>
 
     </section>
 
-    <!-- About Section -->
+    <!-- ABOUT -->
     <section id="about">
 
         <h2>About Me</h2>
 
-        <p>instagram: rassim.7z_
-        tik tok: rassim.7z
-        snap: rassim.7z</p>
+        <p>
+            Instagram: rassim.7z_<br>
+            TikTok: rassim.7z<br>
+            Snap: rassim.7z
+        </p>
 
     </section>
 
-    <!-- Contact Section -->
-  
-<section id="contact">
+    <!-- CONTACT -->
+    <section id="contact">
 
-    <h2>Contact Me</h2>
+        <h2>Contact Me</h2>
 
-    <p>Send me a message!</p>
+        <p>Send me a message!</p>
 
-    <form id="contactForm">
+        <form id="contactForm">
 
-        <input
-            type="text"
-            id="name"
-            placeholder="Your Name"
-            required
-        >
+            <input type="text" id="name"
+                placeholder="Your Name" required>
 
-        <input
-            type="email"
-            id="email"
-            placeholder="Your Email"
-            required
-        >
+            <input type="email" id="email"
+                placeholder="Your Email" required>
 
-        <textarea
-            id="message"
-            placeholder="Your Message"
-            required
-        ></textarea>
+            <textarea id="message"
+                placeholder="Your Message" required></textarea>
 
-        <button type="submit">
-            Send Message
-        </button>
+            <button type="submit">Send Message</button>
 
-    </form>
+        </form>
 
-    <p id="result"></p>
+        <p id="result"></p>
 
-</section>
+    </section>
 
+    <!-- LOGIN -->
+    <section id="login">
 
-    <h2>Login System</h2>
+        <h2>Login System</h2>
 
-    <input
-        type="text"
-        id="username"
-        placeholder="Enter Username"
-    >
+        <input type="text" id="username"
+            placeholder="Enter Username">
 
-    <input
-        type="password"
-        id="password"
-        placeholder="Enter Password"
-    >
+        <input type="password" id="password"
+            placeholder="Enter Password">
 
-    <button onclick="login()">
-        Login
-    </button>
+        <button onclick="login()">Login</button>
 
-    <p id="loginResult"></p>
+        <p id="loginResult"></p>
 
-<button onclick="logout()">
-    Logout
-</button>
+        <button onclick="logout()">Logout</button>
 
-</section>
-<!-- PROJECTS SECTION -->
+    </section>
 
-<section id="projects">
+    <!-- PROJECTS -->
+    <section id="projects">
 
-    <h2>My Projects</h2>
+        <h2>My Projects</h2>
 
-    <div class="cards">
+        <div class="cards">
 
-        <div class="card">
-            <h3>My First Website</h3>
-            <p>This is my first HTML project.</p>
-            <button onclick="showProject('Website')">
-                View Project
-            </button>
+            <div class="card">
+                <h3>My First Website</h3>
+                <p>This is my first HTML project.</p>
+                <button onclick="showProject('Website')">
+                    View Project
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>My Second Project</h3>
+                <p>I am learning CSS design.</p>
+                <button onclick="showProject('CSS Design')">
+                    View Project
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>My Third Project</h3>
+                <p>I am learning JavaScript.</p>
+                <button onclick="showProject('JavaScript')">
+                    View Project
+                </button>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>My Second Project</h3>
-            <p>I am learning CSS design.</p>
-            <button onclick="showProject('CSS Design')">
-                View Project
-            </button>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+
+        <h2>My Gallery</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                    alt="Programming workspace">
+                <h3>Programming</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600"
+                    alt="Technology">
+                <h3>Technology</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600"
+                    alt="Code on screen">
+                <h3>Coding</h3>
+            </div>
+
+            <div class="gallery-card">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                    alt="Team working">
+                <h3>Team Work</h3>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>My Third Project</h3>
-            <p>I am learning JavaScript.</p>
-            <button onclick="showProject('JavaScript')">
-                View Project
-            </button>
-        </div>
+    </section>
 
-    </div>
+    <!-- TODO LIST -->
+    <section id="todo">
 
-</section>
+        <h2>My Tasks</h2>
 
-<!-- GALLERY SECTION -->
+        <input type="text" id="taskInput"
+            placeholder="Enter a new task">
 
-<section id="gallery">
+        <button onclick="addTask()">Add Task</button>
 
-    <h2>My Gallery</h2>
+        <input type="text" id="searchInput"
+            placeholder="Search your tasks..."
+            oninput="searchTasks()">
 
-    <div class="gallery">
+        <ul id="taskList"></ul>
 
-        <div class="gallery-card">
-            <img
-                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
-                alt="Programming workspace"
-            >
-            <h3>Programming</h3>
-        </div>
+    </section>
 
-        <div class="gallery-card">
-            <img
-                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600"
-                alt="Technology"
-            >
-            <h3>Technology</h3>
-        </div>
-
-        <div class="gallery-card">
-            <img
-                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600"
-                alt="Code on screen"
-            >
-            <h3>Coding</h3>
-        </div>
-
-<div class="gallery-card">
-    <img
-        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
-        alt="Team working on computers"
-    >
-    <h3>My Fourth Image</h3>
-</div>
-
-    </div>
-
-</section>
-
-<!-- TODO LIST -->
-
-<section id="todo">
-
-    <h2>My Tasks</h2>
-
-    <input
-        type="text"
-        id="taskInput"
-        placeholder="Enter a new task"
-    >
-
-    <button onclick="addTask()">
-        Add Task
-    </button>
-
-<input
-    type="text"
-    id="searchInput"
-    placeholder="Search your tasks..."
-    oninput="searchTasks()"
->
-
-</section>
-
-<script src="script.js"></script>
-  
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
 
 </body>
 </html>
