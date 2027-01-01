@@ -28,12 +28,15 @@ function showProject(projectName) {
 }
 
 // LOGIN
+
 function login() {
 
     let username = document.getElementById("username").value;
     let password = document.getElementById("password").value;
 
     if (username === "admin" && password === "1234") {
+
+        localStorage.setItem("username", username);
 
         document.getElementById("loginResult").textContent =
             "Welcome Admin!";
@@ -45,6 +48,7 @@ function login() {
 
     }
 }
+
 
 // CONTACT FORM
 const form = document.getElementById("contactForm");
