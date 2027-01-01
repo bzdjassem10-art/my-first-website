@@ -4,10 +4,23 @@ function sayHello() {
     alert("Ana Developer! 🚀");
 }
 
-// CHANGE THEME
+
 function changeTheme() {
+
     document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+
+        localStorage.setItem("theme", "light");
+
+    } else {
+
+        localStorage.setItem("theme", "dark");
+
+    }
+
 }
+
 
 // PROJECTS
 function showProject(projectName) {
