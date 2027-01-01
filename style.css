@@ -342,3 +342,41 @@ body.light-mode #taskList li {
     font-weight: bold;
     margin: 25px;
 }
+
+/* TODO LIST */
+
+#taskList {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#taskList li {
+    background-color: #1f2937;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+body.light-mode #taskList li {
+    background-color: #e5e7eb;
+    color: #111827;
+}
+
+#clock {
+    font-size: 45px;
+    color: #22c55e;
+    font-weight: bold;
+    margin: 25px;
+}
