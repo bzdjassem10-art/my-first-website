@@ -45,3 +45,23 @@ alert(country);
 let name = rassim
 let age = 7
 const city = constantin 
+
+function login() {
+
+    let username = document.getElementById("username").value;
+
+    let password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "1234") {
+
+        document.getElementById("loginResult").textContent =
+            "Welcome Admin!";
+
+    } else {
+
+        document.getElementById("loginResult").textContent =
+            "Wrong username or password!";
+
+    }
+
+}
