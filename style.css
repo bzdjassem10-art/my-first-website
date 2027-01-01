@@ -55,3 +55,20 @@ section {
 section h2 {
     color: #22c55e;
 }
+
+body.light-mode {
+    background-color: white;
+    color: #111827;
+}
+
+body.light-mode nav {
+    background-color: #e5e7eb;
+}
+
+body.light-mode .links a {
+    color: #111827;
+}
+
+body.light-mode p {
+    color: #334155;
+}
