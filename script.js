@@ -199,3 +199,29 @@ function addTask() {
 }
 
 displayTasks();
+
+function searchTasks() {
+
+    let searchValue = document
+        .getElementById("searchInput")
+        .value.toLowerCase();
+
+    let taskItems = document.querySelectorAll("#taskList li");
+
+    taskItems.forEach(function(item) {
+
+        let taskText = item.textContent.toLowerCase();
+
+        if (taskText.includes(searchValue)) {
+
+            item.style.display = "flex";
+
+        } else {
+
+            item.style.display = "none";
+
+        }
+
+    });
+
+}
