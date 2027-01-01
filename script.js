@@ -77,3 +77,15 @@ console.log(myName);
 console.log(myAge);
 console.log(myCity);
 
+
+let savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "light") {
+
+    document.body.classList.add("light-mode");
+
+} else {
+
+    document.body.classList.remove("light-mode");
+
+}
