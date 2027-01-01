@@ -42,3 +42,6 @@ alert(name);
 alert(age);
 
 alert(country);
+let name = rassim
+let age = 7
+const city = constantin 
