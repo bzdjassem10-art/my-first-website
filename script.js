@@ -27,6 +27,15 @@ function showProject(projectName) {
     alert("You selected: " + projectName);
 }
 
+function logout() {
+
+    localStorage.removeItem("username");
+
+    document.getElementById("loginResult").textContent =
+        "You logged out!";
+
+}
+
 // LOGIN
 
 function login() {
