@@ -250,3 +250,12 @@ function updateClock() {
 updateClock();
 
 setInterval(updateClock, 1000);
+alert("JavaScript is working!");
+
+console.log("Clock test started");
+
+setInterval(function() {
+
+    console.log(new Date().toLocaleTimeString());
+
+}, 1000);
