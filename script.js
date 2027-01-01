@@ -25,3 +25,8 @@ if (form) {
         form.reset();
     });
 }
+let name = "rassim";
+let country = "Algeria";
+
+alert("My name is " + name);
+alert("I live in " + country);
