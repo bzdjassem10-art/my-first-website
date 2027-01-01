@@ -1,30 +1,17 @@
 
+/* GENERAL */
+
 body {
     background-color: #101827;
     color: white;
     font-family: Arial, sans-serif;
     text-align: center;
     padding-top: 100px;
+    margin: 0;
+    transition: background-color 0.4s, color 0.4s;
 }
 
-h1 {
-    color: #000000;
-    font-size: 40px;
-}
-
-p {
-    font-size: 50px;
-    color: #22c55e;
-}
-
-button {
-    background-color: #2563eb;
-    color: white;
-    border: none;
-    padding: 15px 30px;
-    border-radius: 10px;
-    cursor: pointer;
-}
+/* NAVIGATION BAR */
 
 nav {
     display: flex;
@@ -32,6 +19,7 @@ nav {
     align-items: center;
     padding: 20px 40px;
     background-color: #111827;
+    transition: background-color 0.4s;
 }
 
 .logo {
@@ -42,19 +30,53 @@ nav {
     color: white;
     text-decoration: none;
     margin-left: 20px;
+    transition: color 0.3s;
 }
 
 .links a:hover {
     color: #22c55e;
 }
 
+/* HOME SECTION */
+
 section {
     padding: 60px 20px;
+}
+
+h1 {
+    color: #22c55e;
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+    color: #cbd5e1;
 }
 
 section h2 {
     color: #22c55e;
 }
+
+/* BUTTONS */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #22c55e;
+    transform: scale(1.05);
+}
+
+/* LIGHT MODE */
 
 body.light-mode {
     background-color: white;
@@ -71,3 +93,36 @@ body.light-mode .links a {
 
 body.light-mode p {
     color: #334155;
+}
+
+body.light-mode h1 {
+    color: blue;
+}
+
+body.light-mode section h2 {
+    color: #16a34a;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .links a {
+        margin: 8px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    button {
+        padding: 12px 20px;
+    }
+
+}
