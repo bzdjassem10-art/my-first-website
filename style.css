@@ -162,3 +162,45 @@ body.light-mode textarea {
 #result {
     color: #22c55e;
 }
+
+/* PROJECT CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1f2937;
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #374151;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #22c55e;
+}
+
+.card h3 {
+    color: #22c55e;
+}
+
+.card p {
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+body.light-mode .card {
+    background-color: #f3f4f6;
+    border-color: #d1d5db;
+}
+
+body.light-mode .card p {
+    color: #334155;
+}
