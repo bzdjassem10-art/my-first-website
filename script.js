@@ -93,3 +93,12 @@ if (savedTheme === "light") {
     document.body.classList.remove("light-mode");
 
 }
+
+let savedUser = localStorage.getItem("username");
+
+if (savedUser) {
+
+    document.getElementById("loginResult").textContent =
+        "Welcome back " + savedUser + "!";
+
+}
