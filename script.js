@@ -1,40 +1,41 @@
 
 // GET STARTED
+
 function sayHello() {
     alert("Ana Developer! 🚀");
 }
 
 
+// CHANGE THEME
+
 function changeTheme() {
 
     document.body.classList.toggle("light-mode");
 
-    if (document.body.classList.contains("light-mode")) {
+    let theme = document.body.classList.contains("light-mode")
+        ? "light"
+        : "dark";
 
-        localStorage.setItem("theme", "light");
+    localStorage.setItem("theme", theme);
 
-    } else {
+}
 
-        localStorage.setItem("theme", "dark");
 
-    }
+// LOAD THEME
 
+let savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "light") {
+    document.body.classList.add("light-mode");
 }
 
 
 // PROJECTS
+
 function showProject(projectName) {
     alert("You selected: " + projectName);
 }
 
-function logout() {
-
-    localStorage.removeItem("username");
-
-    document.getElementById("loginResult").textContent =
-        "You logged out!";
-
-}
 
 // LOGIN
 
@@ -56,52 +57,11 @@ function login() {
             "Wrong username or password!";
 
     }
-}
-
-
-// CONTACT FORM
-const form = document.getElementById("contactForm");
-
-if (form) {
-
-    form.addEventListener("submit", function(event) {
-
-        event.preventDefault();
-
-        const userName = document.getElementById("name").value;
-
-        document.getElementById("result").textContent =
-            "Thank you " + userName + "! Your message is ready.";
-
-        form.reset();
-
-    });
 
 }
 
-// VARIABLES LESSON
-let myName = "Rassim";
 
-let myAge = 7;
-
-const myCity = "Constantine";
-
-console.log(myName);
-console.log(myAge);
-console.log(myCity);
-
-
-let savedTheme = localStorage.getItem("theme");
-
-if (savedTheme === "light") {
-
-    document.body.classList.add("light-mode");
-
-} else {
-
-    document.body.classList.remove("light-mode");
-
-}
+// REMEMBER USER
 
 let savedUser = localStorage.getItem("username");
 
@@ -112,7 +72,60 @@ if (savedUser) {
 
 }
 
-let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+// LOGOUT
+
+function logout() {
+
+    localStorage.removeItem("username");
+
+    document.getElementById("loginResult").textContent =
+        "You logged out!";
+
+}
+
+
+// CONTACT FORM
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let userName = document.getElementById("name").value;
+
+    document.getElementById("result").textContent =
+        "Thank you " + userName + "! Your message is ready.";
+
+    form.reset();
+
+});
+
+
+// VARIABLES
+
+let myName = "Rassim";
+let myAge = 7;
+const myCity = "Constantine";
+
+console.log(myName);
+console.log(myAge);
+console.log(myCity);
+
+
+// TODO LIST
+
+let tasks = [];
+
+try {
+    tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+} catch (error) {
+    tasks = [];
+}
+
+
+// SAVE TASKS
 
 function saveTasks() {
 
@@ -120,13 +133,24 @@ function saveTasks() {
 
 }
 
+
+// DISPLAY TASKS
+
 function displayTasks() {
 
     let taskList = document.getElementById("taskList");
 
     taskList.innerHTML = "";
 
+    let searchValue = document
+        .getElementById("searchInput")
+        .value.toLowerCase();
+
     tasks.forEach(function(task, index) {
+
+        if (!task.text.toLowerCase().includes(searchValue)) {
+            return;
+        }
 
         let li = document.createElement("li");
 
@@ -140,7 +164,7 @@ function displayTasks() {
 
         let doneButton = document.createElement("button");
 
-        doneButton.textContent = "Done";
+        doneButton.textContent = task.completed ? "Undo" : "Done";
 
         doneButton.onclick = function() {
 
@@ -174,6 +198,9 @@ function displayTasks() {
 
 }
 
+
+// ADD TASK
+
 function addTask() {
 
     let input = document.getElementById("taskInput");
@@ -198,64 +225,41 @@ function addTask() {
 
 }
 
-displayTasks();
+
+// SEARCH TASKS
 
 function searchTasks() {
 
-    let searchValue = document
-        .getElementById("searchInput")
-        .value.toLowerCase();
-
-    let taskItems = document.querySelectorAll("#taskList li");
-
-    taskItems.forEach(function(item) {
-
-        let taskText = item.textContent.toLowerCase();
-
-        if (taskText.includes(searchValue)) {
-
-            item.style.display = "flex";
-
-        } else {
-
-            item.style.display = "none";
-
-        }
-
-    });
+    displayTasks();
 
 }
 
 
+// SHOW SAVED TASKS
+
+displayTasks();
+
+
+// DIGITAL CLOCK
+
 function updateClock() {
-
-    let now = new Date();
-
-    let hours = now.getHours();
-    let minutes = now.getMinutes();
-    let seconds = now.getSeconds();
-
-    hours = String(hours).padStart(2, "0");
-    minutes = String(minutes).padStart(2, "0");
-    seconds = String(seconds).padStart(2, "0");
 
     let clock = document.getElementById("clock");
 
-    if (clock) {
-        clock.textContent = `${hours}:${minutes}:${seconds}`;
-    }
+    if (!clock) return;
+
+    let now = new Date();
+
+    let hours = String(now.getHours()).padStart(2, "0");
+    let minutes = String(now.getMinutes()).padStart(2, "0");
+    let seconds = String(now.getSeconds()).padStart(2, "0");
+
+    clock.textContent = hours + ":" + minutes + ":" + seconds;
 
 }
 
 updateClock();
 
 setInterval(updateClock, 1000);
-alert("JavaScript is working!");
 
-console.log("Clock test started");
-
-setInterval(function() {
-
-    console.log(new Date().toLocaleTimeString());
-
-}, 1000);
+console.log("Website loaded successfully!");
